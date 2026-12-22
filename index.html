@@ -20,6 +20,10 @@
 
 </head>
 
+<script>
+  document.getElementById('copyright-year').textContent = new Date().getFullYear();
+</script>
+
 <body>
 
   <div class="site-wrapper">
@@ -49,7 +53,7 @@
 
         <div class="mastfoot">
           <div class="inner">
-            <p>&copy; 2019 John Stratton</p>
+            <p>&copy; <span id="copyright-year"></span> John Stratton</p>
           </div>
         </div>
 
